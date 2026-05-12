@@ -1,0 +1,48 @@
+import { Organization } from "@/types";
+
+export const organizations: Organization[] = [
+  {
+    id: "org-001",
+    name: "QuickDeliver Logistics",
+    adminId: "org-admin-001",
+    driverIds: ["drv-001", "drv-002", "drv-003", "drv-006"],
+    fleetSize: 4,
+    avgScore: 74,
+    totalViolations: 23,
+    city: "Bengaluru",
+    createdAt: "2024-11-01T10:00:00Z",
+  },
+  {
+    id: "org-002",
+    name: "SwiftRide Services",
+    adminId: "org-admin-002",
+    driverIds: ["drv-004", "drv-005"],
+    fleetSize: 2,
+    avgScore: 82,
+    totalViolations: 8,
+    city: "Chennai",
+    createdAt: "2024-12-15T08:00:00Z",
+  },
+  {
+    id: "org-003",
+    name: "UrbanFleet Mobility",
+    adminId: "org-admin-003",
+    driverIds: [],
+    fleetSize: 0,
+    avgScore: 0,
+    totalViolations: 0,
+    city: "Mumbai",
+    createdAt: "2025-01-20T12:00:00Z",
+  },
+  {
+    id: "org-004",
+    name: "MetroMover Transport",
+    adminId: "org-admin-004",
+    driverIds: [],
+    fleetSize: 0,
+    avgScore: 68,
+    totalViolations: 15,
+    city: "Hyderabad",
+    createdAt: "2025-03-01T09:00:00Z",
+  },
+];
