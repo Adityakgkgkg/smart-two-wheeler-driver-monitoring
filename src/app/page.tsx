@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/contexts/AuthContext";
+import { Shield } from "lucide-react";
 
 // Root page — redirect based on auth state
 export default function Home() {
@@ -32,10 +33,13 @@ export default function Home() {
   }, [user, loading, router]);
 
   return (
-    <div className="min-h-screen bg-animated flex items-center justify-center">
-      <div className="animate-pulse text-center">
-        <div className="w-12 h-12 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin mx-auto mb-4" />
-        <p className="text-slate-400 text-sm">Loading DriveGuard...</p>
+    <div className="min-h-screen bg-[#0B0B0D] flex items-center justify-center">
+      <div className="flex flex-col items-center gap-4 animate-fade-in">
+        <div className="w-12 h-12 rounded-[14px] gradient-primary flex items-center justify-center">
+          <Shield className="w-6 h-6 text-white" />
+        </div>
+        <div className="w-7 h-7 border-2 border-[#7C5CFF] border-t-transparent rounded-full animate-spin" />
+        <p className="text-[#4B5563] text-[12px] font-medium">Initializing DriveGuard...</p>
       </div>
     </div>
   );
